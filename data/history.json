@@ -7564,67 +7564,68 @@
   },
   {
     "trade_date": "2026-12-16",
-    "updated_at": "2026-12-16 05:01:07",
+    "updated_at": "2026-12-16 20:15:55",
     "concept_boards": [
       {
         "concept": "其他涨停",
-        "limit_up_count": 31,
-        "leader": "豪声电子",
+        "limit_up_count": 32,
+        "leader": "维宏股份",
         "stocks": [
-          "豪声电子",
-          "矽电股份",
+          "维宏股份",
+          "卡莱特",
           "思特奇",
           "华控赛格",
           "金圆股份",
+          "二六三",
           "首开股份",
           "千里科技",
           "青山纸业",
           "智度股份",
           "永杉锂业",
-          "至纯科技",
+          "森特股份",
           "远程股份",
+          "双环传动",
           "鸣志电器",
           "璞源材料",
-          "澳弘电子",
           "兆威机电",
           "航锦科技",
           "铁流股份",
           "京运通",
-          "中旗新材",
-          "汇顶科技",
-          "大为股份",
-          "超声电子",
+          "雷赛智能",
+          "新坐标",
           "汇源通信",
           "电科芯片",
           "国光电器",
+          "宜宾纸业",
           "睿能科技",
+          "天奇股份",
+          "龙溪股份",
           "公元股份",
           "天融信",
-          "广宇集团",
-          "龙溪股份"
+          "广宇集团"
         ]
       }
     ],
     "limit_up_stocks": [
       {
-        "code": "920701",
-        "name": "豪声电子",
-        "price": 10.09,
-        "change_pct": 20.406,
-        "amount_yuan": 47149941.0,
-        "turnover_pct": 4.87,
+        "code": "300508",
+        "name": "维宏股份",
+        "price": 54.96,
+        "change_pct": 20.0,
+        "amount_yuan": 1069820785.0,
+        "turnover_pct": 24.59,
         "concepts": [
           "其他涨停"
         ],
         "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
       },
       {
-        "code": "301629",
-        "name": "矽电股份",
-        "price": 221.02,
-        "change_pct": 20.002,
-        "amount_yuan": 598402735.0,
-        "turnover_pct": 15.33,
+        "code": "301391",
+        "name": "卡莱特",
+        "price": 72.86,
+        "change_pct": 19.993,
+        "amount_yuan": 1175714485.0,
+        "turnover_pct": 19.14,
         "concepts": [
           "其他涨停"
         ],
@@ -7635,8 +7636,8 @@
         "name": "思特奇",
         "price": 10.75,
         "change_pct": 19.978,
-        "amount_yuan": 457757266.0,
-        "turnover_pct": 14.7,
+        "amount_yuan": 474574146.0,
+        "turnover_pct": 15.22,
         "concepts": [
           "其他涨停"
         ],
@@ -7647,8 +7648,8 @@
         "name": "华控赛格",
         "price": 2.92,
         "change_pct": 10.189,
-        "amount_yuan": 64972839.0,
-        "turnover_pct": 2.25,
+        "amount_yuan": 72648935.0,
+        "turnover_pct": 2.52,
         "concepts": [
           "其他涨停"
         ],
@@ -7659,8 +7660,20 @@
         "name": "金圆股份",
         "price": 3.93,
         "change_pct": 10.084,
-        "amount_yuan": 53153384.0,
-        "turnover_pct": 1.99,
+        "amount_yuan": 68713012.0,
+        "turnover_pct": 2.56,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002467",
+        "name": "二六三",
+        "price": 6.77,
+        "change_pct": 10.081,
+        "amount_yuan": 3034208406.0,
+        "turnover_pct": 36.12,
         "concepts": [
           "其他涨停"
         ],
@@ -7671,8 +7684,8 @@
         "name": "首开股份",
         "price": 3.17,
         "change_pct": 10.069,
-        "amount_yuan": 145118311.0,
-        "turnover_pct": 1.77,
+        "amount_yuan": 154825168.0,
+        "turnover_pct": 1.89,
         "concepts": [
           "其他涨停"
         ],
@@ -7683,8 +7696,8 @@
         "name": "千里科技",
         "price": 6.78,
         "change_pct": 10.065,
-        "amount_yuan": 112042578.0,
-        "turnover_pct": 0.37,
+        "amount_yuan": 121049401.0,
+        "turnover_pct": 0.39,
         "concepts": [
           "其他涨停"
         ],
@@ -7695,8 +7708,8 @@
         "name": "青山纸业",
         "price": 3.5,
         "change_pct": 10.063,
-        "amount_yuan": 866996766.0,
-        "turnover_pct": 11.66,
+        "amount_yuan": 1232699341.0,
+        "turnover_pct": 16.39,
         "concepts": [
           "其他涨停"
         ],
@@ -7707,8 +7720,8 @@
         "name": "智度股份",
         "price": 6.79,
         "change_pct": 10.049,
-        "amount_yuan": 581572287.0,
-        "turnover_pct": 6.94,
+        "amount_yuan": 616227768.0,
+        "turnover_pct": 7.35,
         "concepts": [
           "其他涨停"
         ],
@@ -7719,20 +7732,20 @@
         "name": "永杉锂业",
         "price": 10.74,
         "change_pct": 10.041,
-        "amount_yuan": 490989926.0,
-        "turnover_pct": 9.12,
+        "amount_yuan": 518234084.0,
+        "turnover_pct": 9.62,
         "concepts": [
           "其他涨停"
         ],
         "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
       },
       {
-        "code": "603690",
-        "name": "至纯科技",
-        "price": 20.96,
-        "change_pct": 10.026,
-        "amount_yuan": 534654424.0,
-        "turnover_pct": 6.97,
+        "code": "603098",
+        "name": "森特股份",
+        "price": 11.95,
+        "change_pct": 10.037,
+        "amount_yuan": 150657005.0,
+        "turnover_pct": 2.48,
         "concepts": [
           "其他涨停"
         ],
@@ -7743,8 +7756,20 @@
         "name": "远程股份",
         "price": 4.17,
         "change_pct": 10.026,
-        "amount_yuan": 316413261.0,
-        "turnover_pct": 10.72,
+        "amount_yuan": 389927638.0,
+        "turnover_pct": 13.18,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002472",
+        "name": "双环传动",
+        "price": 49.78,
+        "change_pct": 10.011,
+        "amount_yuan": 4045928053.0,
+        "turnover_pct": 10.87,
         "concepts": [
           "其他涨停"
         ],
@@ -7755,8 +7780,8 @@
         "name": "鸣志电器",
         "price": 60.45,
         "change_pct": 10.009,
-        "amount_yuan": 1131991826.0,
-        "turnover_pct": 4.56,
+        "amount_yuan": 1185707696.0,
+        "turnover_pct": 4.77,
         "concepts": [
           "其他涨停"
         ],
@@ -7767,20 +7792,8 @@
         "name": "璞源材料",
         "price": 15.39,
         "change_pct": 10.007,
-        "amount_yuan": 117467219.0,
-        "turnover_pct": 3.32,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "605058",
-        "name": "澳弘电子",
-        "price": 44.2,
-        "change_pct": 10.005,
-        "amount_yuan": 416412684.0,
-        "turnover_pct": 6.93,
+        "amount_yuan": 122024198.0,
+        "turnover_pct": 3.45,
         "concepts": [
           "其他涨停"
         ],
@@ -7791,8 +7804,8 @@
         "name": "兆威机电",
         "price": 109.87,
         "change_pct": 10.002,
-        "amount_yuan": 1972395910.0,
-        "turnover_pct": 8.79,
+        "amount_yuan": 2012110509.0,
+        "turnover_pct": 8.97,
         "concepts": [
           "其他涨停"
         ],
@@ -7803,8 +7816,8 @@
         "name": "航锦科技",
         "price": 11.33,
         "change_pct": 10.0,
-        "amount_yuan": 547283021.0,
-        "turnover_pct": 7.76,
+        "amount_yuan": 586534775.0,
+        "turnover_pct": 8.29,
         "concepts": [
           "其他涨停"
         ],
@@ -7815,8 +7828,8 @@
         "name": "铁流股份",
         "price": 25.3,
         "change_pct": 10.0,
-        "amount_yuan": 511944199.0,
-        "turnover_pct": 9.14,
+        "amount_yuan": 524048731.0,
+        "turnover_pct": 9.35,
         "concepts": [
           "其他涨停"
         ],
@@ -7827,68 +7840,44 @@
         "name": "京运通",
         "price": 2.75,
         "change_pct": 10.0,
-        "amount_yuan": 234911388.0,
-        "turnover_pct": 3.64,
+        "amount_yuan": 302489233.0,
+        "turnover_pct": 4.66,
         "concepts": [
           "其他涨停"
         ],
         "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
       },
       {
-        "code": "001212",
-        "name": "中旗新材",
-        "price": 32.68,
-        "change_pct": 9.997,
-        "amount_yuan": 532497392.0,
-        "turnover_pct": 9.83,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "603160",
-        "name": "汇顶科技",
-        "price": 59.53,
+        "code": "002979",
+        "name": "雷赛智能",
+        "price": 57.99,
         "change_pct": 9.996,
-        "amount_yuan": 884914655.0,
-        "turnover_pct": 3.27,
+        "amount_yuan": 1688097545.0,
+        "turnover_pct": 13.29,
         "concepts": [
           "其他涨停"
         ],
         "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
       },
       {
-        "code": "002213",
-        "name": "大为股份",
-        "price": 22.12,
-        "change_pct": 9.995,
-        "amount_yuan": 412793504.0,
-        "turnover_pct": 9.32,
+        "code": "603040",
+        "name": "新坐标",
+        "price": 53.83,
+        "change_pct": 9.992,
+        "amount_yuan": 496047528.0,
+        "turnover_pct": 4.92,
         "concepts": [
           "其他涨停"
         ],
         "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "000823",
-        "name": "超声电子",
-        "price": 21.58,
-        "change_pct": 9.99,
-        "amount_yuan": 1643062805.0,
-        "turnover_pct": 13.39,
-        "concepts": [
-          "PCB"
-        ],
-        "limit_reason": "AI服务器与高速连接需求改善，PCB/铜连接方向走强"
       },
       {
         "code": "000586",
         "name": "汇源通信",
         "price": 10.24,
         "change_pct": 9.989,
-        "amount_yuan": 116111798.0,
-        "turnover_pct": 6.29,
+        "amount_yuan": 123907510.0,
+        "turnover_pct": 6.68,
         "concepts": [
           "其他涨停"
         ],
@@ -7899,8 +7888,8 @@
         "name": "电科芯片",
         "price": 12.45,
         "change_pct": 9.982,
-        "amount_yuan": 787326813.0,
-        "turnover_pct": 5.55,
+        "amount_yuan": 829300743.0,
+        "turnover_pct": 5.83,
         "concepts": [
           "其他涨停"
         ],
@@ -7911,8 +7900,20 @@
         "name": "国光电器",
         "price": 11.13,
         "change_pct": 9.98,
-        "amount_yuan": 291090017.0,
-        "turnover_pct": 4.66,
+        "amount_yuan": 306612894.0,
+        "turnover_pct": 4.9,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "600793",
+        "name": "宜宾纸业",
+        "price": 15.1,
+        "change_pct": 9.978,
+        "amount_yuan": 239804686.0,
+        "turnover_pct": 9.34,
         "concepts": [
           "其他涨停"
         ],
@@ -7923,8 +7924,32 @@
         "name": "睿能科技",
         "price": 17.97,
         "change_pct": 9.976,
-        "amount_yuan": 99530868.0,
-        "turnover_pct": 2.77,
+        "amount_yuan": 110280522.0,
+        "turnover_pct": 3.06,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002009",
+        "name": "天奇股份",
+        "price": 17.42,
+        "change_pct": 9.975,
+        "amount_yuan": 969411147.0,
+        "turnover_pct": 16.54,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "600592",
+        "name": "龙溪股份",
+        "price": 16.87,
+        "change_pct": 9.974,
+        "amount_yuan": 696323149.0,
+        "turnover_pct": 10.74,
         "concepts": [
           "其他涨停"
         ],
@@ -7935,8 +7960,8 @@
         "name": "公元股份",
         "price": 3.53,
         "change_pct": 9.969,
-        "amount_yuan": 18721138.0,
-        "turnover_pct": 0.51,
+        "amount_yuan": 42347537.0,
+        "turnover_pct": 1.1,
         "concepts": [
           "其他涨停"
         ],
@@ -7947,8 +7972,8 @@
         "name": "天融信",
         "price": 6.97,
         "change_pct": 9.937,
-        "amount_yuan": 657578597.0,
-        "turnover_pct": 8.26,
+        "amount_yuan": 680717130.0,
+        "turnover_pct": 8.54,
         "concepts": [
           "其他涨停"
         ],
@@ -7959,20 +7984,8 @@
         "name": "广宇集团",
         "price": 2.77,
         "change_pct": 9.921,
-        "amount_yuan": 119062817.0,
-        "turnover_pct": 5.6,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "600592",
-        "name": "龙溪股份",
-        "price": 16.85,
-        "change_pct": 9.844,
-        "amount_yuan": 515673894.0,
-        "turnover_pct": 8.06,
+        "amount_yuan": 123766277.0,
+        "turnover_pct": 5.82,
         "concepts": [
           "其他涨停"
         ],
