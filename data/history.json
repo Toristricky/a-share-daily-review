@@ -1,85 +1,5 @@
 [
   {
-    "trade_date": "2026-12-10",
-    "updated_at": "2026-12-10 01:28:33",
-    "concept_boards": [
-      {
-        "concept": "其他涨停",
-        "limit_up_count": 5,
-        "leader": "中安科",
-        "stocks": [
-          "中安科",
-          "华东数控",
-          "华东重机",
-          "银宝山新",
-          "西安饮食"
-        ]
-      }
-    ],
-    "limit_up_stocks": [
-      {
-        "code": "600654",
-        "name": "中安科",
-        "price": 3.25,
-        "change_pct": 10.169,
-        "amount_yuan": 58476135.0,
-        "turnover_pct": 0.78,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "002248",
-        "name": "华东数控",
-        "price": 10.2,
-        "change_pct": 10.032,
-        "amount_yuan": 17709036.0,
-        "turnover_pct": 0.56,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "002685",
-        "name": "华东重机",
-        "price": 9.35,
-        "change_pct": 10.0,
-        "amount_yuan": 85420020.0,
-        "turnover_pct": 0.91,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "002786",
-        "name": "银宝山新",
-        "price": 7.74,
-        "change_pct": 9.943,
-        "amount_yuan": 16301454.0,
-        "turnover_pct": 0.43,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      },
-      {
-        "code": "000721",
-        "name": "西安饮食",
-        "price": 8.3,
-        "change_pct": 9.934,
-        "amount_yuan": 103027900.0,
-        "turnover_pct": 2.42,
-        "concepts": [
-          "其他涨停"
-        ],
-        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
-      }
-    ]
-  },
-  {
     "trade_date": "2026-12-11",
     "updated_at": "2026-12-11 04:22:50",
     "concept_boards": [
@@ -5706,6 +5626,860 @@
         "change_pct": 9.935,
         "amount_yuan": 420042058.0,
         "turnover_pct": 9.84,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      }
+    ]
+  },
+  {
+    "trade_date": "2026-12-24",
+    "updated_at": "2026-12-24 17:42:23",
+    "concept_boards": [
+      {
+        "concept": "消费电子",
+        "limit_up_count": 2,
+        "leader": "联域股份",
+        "stocks": [
+          "联域股份",
+          "智微智能"
+        ]
+      },
+      {
+        "concept": "其他涨停",
+        "limit_up_count": 62,
+        "leader": "舜宇精工",
+        "stocks": [
+          "舜宇精工",
+          "南模生物",
+          "恒工精密",
+          "翔楼新材",
+          "斯菱智驱",
+          "正强股份",
+          "重庆钢铁",
+          "三峡新材",
+          "澳洋健康",
+          "德豪润达",
+          "金能科技",
+          "奥飞娱乐",
+          "合富中国",
+          "启明信息",
+          "文灿股份",
+          "正川股份",
+          "百花医药",
+          "东信和平",
+          "林平发展",
+          "楚天龙",
+          "飞亚达",
+          "艾艾精工",
+          "高新发展",
+          "东睦股份",
+          "科森科技",
+          "铁流股份",
+          "雷赛智能",
+          "征和工业",
+          "模塑科技",
+          "海洋王",
+          "柯力传感",
+          "秦川机床",
+          "天融信",
+          "国茂股份",
+          "千里科技",
+          "日辰股份",
+          "恒宝股份",
+          "北特科技",
+          "凯迪股份",
+          "宁波东力",
+          "银轮股份",
+          "杰克科技",
+          "双环传动",
+          "爱丽家居",
+          "金帝股份",
+          "宇环数控",
+          "广东鸿图",
+          "香山股份",
+          "华翔股份",
+          "天圣制药",
+          "光洋股份",
+          "赛福天",
+          "泰尔股份",
+          "大庆华科",
+          "东方海洋",
+          "恒银科技",
+          "信雅达",
+          "奋达科技",
+          "中重科技",
+          "嘉美包装",
+          "中化装备",
+          "首开股份"
+        ]
+      }
+    ],
+    "limit_up_stocks": [
+      {
+        "code": "920906",
+        "name": "舜宇精工",
+        "price": 17.4,
+        "change_pct": 28.319,
+        "amount_yuan": 153586192.0,
+        "turnover_pct": 27.16,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "688265",
+        "name": "南模生物",
+        "price": 47.56,
+        "change_pct": 20.01,
+        "amount_yuan": 221291570.0,
+        "turnover_pct": 6.34,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "301261",
+        "name": "恒工精密",
+        "price": 88.2,
+        "change_pct": 20.0,
+        "amount_yuan": 741671872.0,
+        "turnover_pct": 8.39,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "301160",
+        "name": "翔楼新材",
+        "price": 36.42,
+        "change_pct": 20.0,
+        "amount_yuan": 573336078.0,
+        "turnover_pct": 14.55,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "301550",
+        "name": "斯菱智驱",
+        "price": 138.92,
+        "change_pct": 19.997,
+        "amount_yuan": 2505330535.0,
+        "turnover_pct": 9.08,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "301119",
+        "name": "正强股份",
+        "price": 32.36,
+        "change_pct": 19.985,
+        "amount_yuan": 359418663.0,
+        "turnover_pct": 9.85,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "601005",
+        "name": "重庆钢铁",
+        "price": 1.07,
+        "change_pct": 10.309,
+        "amount_yuan": 643912153.0,
+        "turnover_pct": 7.98,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "600293",
+        "name": "三峡新材",
+        "price": 3.03,
+        "change_pct": 10.182,
+        "amount_yuan": 479724522.0,
+        "turnover_pct": 13.92,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002172",
+        "name": "澳洋健康",
+        "price": 5.34,
+        "change_pct": 10.103,
+        "amount_yuan": 900683934.0,
+        "turnover_pct": 23.18,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002005",
+        "name": "德豪润达",
+        "price": 2.4,
+        "change_pct": 10.092,
+        "amount_yuan": 244661765.0,
+        "turnover_pct": 5.9,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603113",
+        "name": "金能科技",
+        "price": 4.26,
+        "change_pct": 10.078,
+        "amount_yuan": 91183622.0,
+        "turnover_pct": 2.57,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002292",
+        "name": "奥飞娱乐",
+        "price": 8.53,
+        "change_pct": 10.065,
+        "amount_yuan": 431623310.0,
+        "turnover_pct": 5.08,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603122",
+        "name": "合富中国",
+        "price": 12.06,
+        "change_pct": 10.036,
+        "amount_yuan": 364841685.0,
+        "turnover_pct": 7.79,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002232",
+        "name": "启明信息",
+        "price": 14.7,
+        "change_pct": 10.03,
+        "amount_yuan": 178668565.0,
+        "turnover_pct": 3.09,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603348",
+        "name": "文灿股份",
+        "price": 15.04,
+        "change_pct": 10.022,
+        "amount_yuan": 56376592.0,
+        "turnover_pct": 1.21,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603976",
+        "name": "正川股份",
+        "price": 21.2,
+        "change_pct": 10.016,
+        "amount_yuan": 108065219.0,
+        "turnover_pct": 3.05,
+        "concepts": [
+          "医药/消费"
+        ],
+        "limit_reason": "医药、食品消费和低位消费题材活跃"
+      },
+      {
+        "code": "600721",
+        "name": "百花医药",
+        "price": 9.01,
+        "change_pct": 10.012,
+        "amount_yuan": 907065737.0,
+        "turnover_pct": 26.91,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "price": 20.88,
+        "change_pct": 10.011,
+        "amount_yuan": 2189919846.0,
+        "turnover_pct": 18.66,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603284",
+        "name": "林平发展",
+        "price": 37.26,
+        "change_pct": 10.009,
+        "amount_yuan": 130122953.0,
+        "turnover_pct": 18.61,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "003040",
+        "name": "楚天龙",
+        "price": 13.3,
+        "change_pct": 10.008,
+        "amount_yuan": 636026151.0,
+        "turnover_pct": 10.65,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "000026",
+        "name": "飞亚达",
+        "price": 31.0,
+        "change_pct": 10.007,
+        "amount_yuan": 699370060.0,
+        "turnover_pct": 6.32,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603580",
+        "name": "艾艾精工",
+        "price": 45.07,
+        "change_pct": 10.007,
+        "amount_yuan": 296721251.0,
+        "turnover_pct": 5.28,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "000628",
+        "name": "高新发展",
+        "price": 45.41,
+        "change_pct": 10.005,
+        "amount_yuan": 774979582.0,
+        "turnover_pct": 9.15,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "600114",
+        "name": "东睦股份",
+        "price": 23.09,
+        "change_pct": 10.005,
+        "amount_yuan": 482398573.0,
+        "turnover_pct": 3.44,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "001326",
+        "name": "联域股份",
+        "price": 63.88,
+        "change_pct": 10.005,
+        "amount_yuan": 200777489.0,
+        "turnover_pct": 11.17,
+        "concepts": [
+          "消费电子"
+        ],
+        "limit_reason": "端侧AI、连接器和零部件弹性带动消费电子修复"
+      },
+      {
+        "code": "603626",
+        "name": "科森科技",
+        "price": 31.34,
+        "change_pct": 10.004,
+        "amount_yuan": 945617449.0,
+        "turnover_pct": 5.5,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603926",
+        "name": "铁流股份",
+        "price": 31.12,
+        "change_pct": 10.004,
+        "amount_yuan": 412338880.0,
+        "turnover_pct": 5.87,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002979",
+        "name": "雷赛智能",
+        "price": 62.47,
+        "change_pct": 10.002,
+        "amount_yuan": 1509224344.0,
+        "turnover_pct": 10.88,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "003033",
+        "name": "征和工业",
+        "price": 90.07,
+        "change_pct": 10.002,
+        "amount_yuan": 285099027.0,
+        "turnover_pct": 4.05,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "000700",
+        "name": "模塑科技",
+        "price": 21.45,
+        "change_pct": 10.0,
+        "amount_yuan": 1692802497.0,
+        "turnover_pct": 8.93,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002724",
+        "name": "海洋王",
+        "price": 13.86,
+        "change_pct": 10.0,
+        "amount_yuan": 1681971861.0,
+        "turnover_pct": 22.81,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603662",
+        "name": "柯力传感",
+        "price": 67.98,
+        "change_pct": 10.0,
+        "amount_yuan": 1285094226.0,
+        "turnover_pct": 6.94,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "001339",
+        "name": "智微智能",
+        "price": 60.83,
+        "change_pct": 10.0,
+        "amount_yuan": 513056155.0,
+        "turnover_pct": 5.34,
+        "concepts": [
+          "消费电子"
+        ],
+        "limit_reason": "端侧AI、连接器和零部件弹性带动消费电子修复"
+      },
+      {
+        "code": "000837",
+        "name": "秦川机床",
+        "price": 12.43,
+        "change_pct": 10.0,
+        "amount_yuan": 497977779.0,
+        "turnover_pct": 4.04,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002212",
+        "name": "天融信",
+        "price": 7.7,
+        "change_pct": 10.0,
+        "amount_yuan": 393507692.0,
+        "turnover_pct": 4.38,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603915",
+        "name": "国茂股份",
+        "price": 18.81,
+        "change_pct": 10.0,
+        "amount_yuan": 352087960.0,
+        "turnover_pct": 2.94,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "601777",
+        "name": "千里科技",
+        "price": 6.82,
+        "change_pct": 10.0,
+        "amount_yuan": 267218422.0,
+        "turnover_pct": 0.87,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603755",
+        "name": "日辰股份",
+        "price": 32.12,
+        "change_pct": 10.0,
+        "amount_yuan": 230072156.0,
+        "turnover_pct": 7.41,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "price": 12.21,
+        "change_pct": 10.0,
+        "amount_yuan": 157303152.0,
+        "turnover_pct": 2.12,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603009",
+        "name": "北特科技",
+        "price": 79.21,
+        "change_pct": 9.999,
+        "amount_yuan": 1221034615.0,
+        "turnover_pct": 4.56,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "605288",
+        "name": "凯迪股份",
+        "price": 66.45,
+        "change_pct": 9.998,
+        "amount_yuan": 200019747.0,
+        "turnover_pct": 3.17,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002164",
+        "name": "宁波东力",
+        "price": 25.53,
+        "change_pct": 9.996,
+        "amount_yuan": 1492389598.0,
+        "turnover_pct": 12.46,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002126",
+        "name": "银轮股份",
+        "price": 27.73,
+        "change_pct": 9.996,
+        "amount_yuan": 1004851661.0,
+        "turnover_pct": 4.6,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603337",
+        "name": "杰克科技",
+        "price": 46.22,
+        "change_pct": 9.995,
+        "amount_yuan": 456396211.0,
+        "turnover_pct": 2.14,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002472",
+        "name": "双环传动",
+        "price": 56.9,
+        "change_pct": 9.994,
+        "amount_yuan": 2771860429.0,
+        "turnover_pct": 6.53,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603221",
+        "name": "爱丽家居",
+        "price": 17.06,
+        "change_pct": 9.994,
+        "amount_yuan": 82656280.0,
+        "turnover_pct": 2.0,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603270",
+        "name": "金帝股份",
+        "price": 33.24,
+        "change_pct": 9.993,
+        "amount_yuan": 240517720.0,
+        "turnover_pct": 7.12,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002903",
+        "name": "宇环数控",
+        "price": 21.36,
+        "change_pct": 9.99,
+        "amount_yuan": 242717529.0,
+        "turnover_pct": 10.73,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002101",
+        "name": "广东鸿图",
+        "price": 9.69,
+        "change_pct": 9.989,
+        "amount_yuan": 369669036.0,
+        "turnover_pct": 5.82,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002870",
+        "name": "香山股份",
+        "price": 37.66,
+        "change_pct": 9.988,
+        "amount_yuan": 155706300.0,
+        "turnover_pct": 3.25,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603112",
+        "name": "华翔股份",
+        "price": 25.77,
+        "change_pct": 9.987,
+        "amount_yuan": 935393393.0,
+        "turnover_pct": 7.05,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002872",
+        "name": "天圣制药",
+        "price": 7.82,
+        "change_pct": 9.986,
+        "amount_yuan": 408862548.0,
+        "turnover_pct": 25.68,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "price": 29.52,
+        "change_pct": 9.985,
+        "amount_yuan": 1049594892.0,
+        "turnover_pct": 7.11,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603028",
+        "name": "赛福天",
+        "price": 6.61,
+        "change_pct": 9.983,
+        "amount_yuan": 67359347.0,
+        "turnover_pct": 3.67,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002347",
+        "name": "泰尔股份",
+        "price": 6.28,
+        "change_pct": 9.982,
+        "amount_yuan": 112159638.0,
+        "turnover_pct": 3.66,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "000985",
+        "name": "大庆华科",
+        "price": 16.86,
+        "change_pct": 9.98,
+        "amount_yuan": 190736658.0,
+        "turnover_pct": 9.16,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "price": 7.61,
+        "change_pct": 9.971,
+        "amount_yuan": 5043086423.0,
+        "turnover_pct": 43.01,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603106",
+        "name": "恒银科技",
+        "price": 7.39,
+        "change_pct": 9.97,
+        "amount_yuan": 401931267.0,
+        "turnover_pct": 10.72,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "600571",
+        "name": "信雅达",
+        "price": 12.69,
+        "change_pct": 9.965,
+        "amount_yuan": 845239008.0,
+        "turnover_pct": 15.57,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002681",
+        "name": "奋达科技",
+        "price": 5.41,
+        "change_pct": 9.959,
+        "amount_yuan": 917487976.0,
+        "turnover_pct": 11.24,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "603135",
+        "name": "中重科技",
+        "price": 10.38,
+        "change_pct": 9.958,
+        "amount_yuan": 373398935.0,
+        "turnover_pct": 5.89,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "002969",
+        "name": "嘉美包装",
+        "price": 10.49,
+        "change_pct": 9.958,
+        "amount_yuan": 158140526.0,
+        "turnover_pct": 1.38,
+        "concepts": [
+          "其他涨停"
+        ],
+        "limit_reason": "单股事件、低位补涨或暂未归入主线概念"
+      },
+      {
+        "code": "600579",
+        "name": "中化装备",
+        "price": 6.63,
+        "change_pct": 9.95,
+        "amount_yuan": 138630301.0,
+        "turnover_pct": 4.33,
+        "concepts": [
+          "基建工程"
+        ],
+        "limit_reason": "基建工程、工业装备和设备更新方向走强"
+      },
+      {
+        "code": "600376",
+        "name": "首开股份",
+        "price": 3.22,
+        "change_pct": 9.898,
+        "amount_yuan": 825781106.0,
+        "turnover_pct": 10.72,
         "concepts": [
           "其他涨停"
         ],
