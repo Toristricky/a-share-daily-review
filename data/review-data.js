@@ -1,8 +1,8 @@
 window.__REVIEW_DATA__ = {
-  "updated_at": "2026-12-31 18:42:54",
-  "data_updated_at": "2026-12-31 18:42:54",
-  "last_checked_at": "2026-12-31 18:42:54",
-  "trade_date": "2026-12-31",
+  "updated_at": "2027-01-01 18:51:04",
+  "data_updated_at": "2027-01-01 18:51:04",
+  "last_checked_at": "2027-01-01 18:51:04",
+  "trade_date": "2027-01-01",
   "status": "ok",
   "source": "Tencent index quote + Sina A-share rank fallback; Eastmoney when available",
   "source_status": {
@@ -15,7 +15,7 @@ window.__REVIEW_DATA__ = {
     "detail_fundamentals": "partial_from_sina_rank",
     "freshness": "fresh_fetch",
     "notes": [],
-    "updated_at": "2026-12-31 18:42:54"
+    "updated_at": "2027-01-01 18:51:04"
   },
   "indices": [
     {
@@ -97,15 +97,13 @@ window.__REVIEW_DATA__ = {
           "pb": 12.628,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "920316",
@@ -130,9 +128,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "920207",
@@ -157,9 +153,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "301231",
@@ -178,15 +172,13 @@ window.__REVIEW_DATA__ = {
           "pb": 3.27,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "300768",
@@ -205,15 +197,13 @@ window.__REVIEW_DATA__ = {
           "pb": 4.507,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688607",
@@ -238,9 +228,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688561",
@@ -290,9 +278,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688651",
@@ -342,9 +328,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688132",
@@ -369,9 +353,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "301557",
@@ -390,15 +372,13 @@ window.__REVIEW_DATA__ = {
           "pb": 3.847,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688229",
@@ -423,9 +403,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688080",
@@ -450,9 +428,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688158",
@@ -477,9 +453,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "300017",
@@ -498,15 +472,13 @@ window.__REVIEW_DATA__ = {
           "pb": 5.641,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688262",
@@ -531,9 +503,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "688030",
@@ -558,9 +528,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "300302",
@@ -579,15 +547,13 @@ window.__REVIEW_DATA__ = {
           "pb": 8.219,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603956",
@@ -612,9 +578,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002253",
@@ -633,15 +597,13 @@ window.__REVIEW_DATA__ = {
           "pb": 2.043,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603803",
@@ -666,9 +628,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002197",
@@ -687,7 +647,7 @@ window.__REVIEW_DATA__ = {
           "pb": 2.97,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -712,15 +672,13 @@ window.__REVIEW_DATA__ = {
           "pb": 7.042,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:36:00",
+          "ticktime": "16:30:00",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "000017",
@@ -739,15 +697,13 @@ window.__REVIEW_DATA__ = {
           "pb": 9.386,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603993",
@@ -772,9 +728,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "600850",
@@ -818,7 +772,7 @@ window.__REVIEW_DATA__ = {
           "pb": -102.949,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -849,9 +803,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603496",
@@ -895,15 +847,13 @@ window.__REVIEW_DATA__ = {
           "pb": 4.146,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "600588",
@@ -928,9 +878,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "000938",
@@ -949,15 +897,13 @@ window.__REVIEW_DATA__ = {
           "pb": 4.316,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "605566",
@@ -1001,7 +947,7 @@ window.__REVIEW_DATA__ = {
           "pb": 5.005,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:00",
+          "ticktime": "16:29:00",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1026,7 +972,7 @@ window.__REVIEW_DATA__ = {
           "pb": 5.803,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1051,15 +997,13 @@ window.__REVIEW_DATA__ = {
           "pb": 1.444,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603859",
@@ -1084,9 +1028,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002048",
@@ -1105,7 +1047,7 @@ window.__REVIEW_DATA__ = {
           "pb": 1.556,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1130,15 +1072,13 @@ window.__REVIEW_DATA__ = {
           "pb": 4.799,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002164",
@@ -1157,7 +1097,7 @@ window.__REVIEW_DATA__ = {
           "pb": 9.696,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1188,9 +1128,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002827",
@@ -1209,15 +1147,13 @@ window.__REVIEW_DATA__ = {
           "pb": 14.605,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "000700",
@@ -1236,7 +1172,7 @@ window.__REVIEW_DATA__ = {
           "pb": 4.574,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1261,7 +1197,7 @@ window.__REVIEW_DATA__ = {
           "pb": 4.315,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:36:00",
+          "ticktime": "16:30:00",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1317,9 +1253,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "000948",
@@ -1338,15 +1272,13 @@ window.__REVIEW_DATA__ = {
           "pb": 2.376,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "001208",
@@ -1365,15 +1297,13 @@ window.__REVIEW_DATA__ = {
           "pb": 2.535,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "605398",
@@ -1442,15 +1372,13 @@ window.__REVIEW_DATA__ = {
           "pb": 1.328,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:00",
+          "ticktime": "16:29:00",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "003033",
@@ -1469,7 +1397,7 @@ window.__REVIEW_DATA__ = {
           "pb": 5.224,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1494,15 +1422,13 @@ window.__REVIEW_DATA__ = {
           "pb": 5.972,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "000408",
@@ -1521,15 +1447,13 @@ window.__REVIEW_DATA__ = {
           "pb": 6.09,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "001326",
@@ -1548,7 +1472,7 @@ window.__REVIEW_DATA__ = {
           "pb": 4.029,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "消费电子"
@@ -1604,9 +1528,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "601168",
@@ -1631,9 +1553,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603232",
@@ -1683,9 +1603,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "000573",
@@ -1704,15 +1622,13 @@ window.__REVIEW_DATA__ = {
           "pb": 3.13,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002912",
@@ -1731,7 +1647,7 @@ window.__REVIEW_DATA__ = {
           "pb": 3.521,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1756,7 +1672,7 @@ window.__REVIEW_DATA__ = {
           "pb": 4.772,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1781,15 +1697,13 @@ window.__REVIEW_DATA__ = {
           "pb": 2.628,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002987",
@@ -1808,15 +1722,13 @@ window.__REVIEW_DATA__ = {
           "pb": 4.834,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "605133",
@@ -1841,9 +1753,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603138",
@@ -1912,15 +1822,13 @@ window.__REVIEW_DATA__ = {
           "pb": 4.945,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:15",
+          "ticktime": "16:29:15",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "600857",
@@ -1945,9 +1853,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "002212",
@@ -1966,7 +1872,7 @@ window.__REVIEW_DATA__ = {
           "pb": 1.49,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:30",
+          "ticktime": "16:29:30",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
@@ -1997,9 +1903,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "601360",
@@ -2024,9 +1928,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "000737",
@@ -2045,15 +1947,13 @@ window.__REVIEW_DATA__ = {
           "pb": 2.323,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603458",
@@ -2122,15 +2022,13 @@ window.__REVIEW_DATA__ = {
           "pb": 2.786,
           "market_cap_wan": null,
           "float_market_cap_wan": null,
-          "ticktime": "15:35:45",
+          "ticktime": "16:29:45",
           "source": "Sina Market_Center.getHQNodeData",
           "concepts": [
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "603912",
@@ -2155,9 +2053,7 @@ window.__REVIEW_DATA__ = {
             "其他涨停"
           ],
           "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-          "new_concepts": [
-            "其他涨停"
-          ]
+          "new_concepts": []
         },
         {
           "code": "601068",
@@ -2205,15 +2101,13 @@ window.__REVIEW_DATA__ = {
       "pb": 12.628,
       "pe": 91.559,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "920316",
@@ -2238,9 +2132,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "920207",
@@ -2265,9 +2157,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "301231",
@@ -2286,15 +2176,13 @@ window.__REVIEW_DATA__ = {
       "pb": 3.27,
       "pe": -142.273,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "300768",
@@ -2313,15 +2201,13 @@ window.__REVIEW_DATA__ = {
       "pb": 4.507,
       "pe": 86.655,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688607",
@@ -2346,9 +2232,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688561",
@@ -2398,9 +2282,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688651",
@@ -2450,9 +2332,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688132",
@@ -2477,9 +2357,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "301557",
@@ -2498,15 +2376,13 @@ window.__REVIEW_DATA__ = {
       "pb": 3.847,
       "pe": 30.923,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688229",
@@ -2531,9 +2407,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688080",
@@ -2558,9 +2432,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688158",
@@ -2585,9 +2457,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "300017",
@@ -2606,15 +2476,13 @@ window.__REVIEW_DATA__ = {
       "pb": 5.641,
       "pe": 70.939,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688262",
@@ -2639,9 +2507,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "688030",
@@ -2666,9 +2532,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "300302",
@@ -2687,15 +2551,13 @@ window.__REVIEW_DATA__ = {
       "pb": 8.219,
       "pe": -218.961,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603956",
@@ -2720,9 +2582,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002253",
@@ -2741,15 +2601,13 @@ window.__REVIEW_DATA__ = {
       "pb": 2.043,
       "pe": -6.88,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603803",
@@ -2774,9 +2632,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002197",
@@ -2795,7 +2651,7 @@ window.__REVIEW_DATA__ = {
       "pb": 2.97,
       "pe": -13.935,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -2820,15 +2676,13 @@ window.__REVIEW_DATA__ = {
       "pb": 7.042,
       "pe": 427.0,
       "industry": "",
-      "ticktime": "15:36:00",
+      "ticktime": "16:30:00",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "000017",
@@ -2847,15 +2701,13 @@ window.__REVIEW_DATA__ = {
       "pb": 9.386,
       "pe": 89.95,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603993",
@@ -2880,9 +2732,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "600850",
@@ -2926,7 +2776,7 @@ window.__REVIEW_DATA__ = {
       "pb": -102.949,
       "pe": -24.0,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -2957,9 +2807,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603496",
@@ -3003,15 +2851,13 @@ window.__REVIEW_DATA__ = {
       "pb": 4.146,
       "pe": -96.19,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "600588",
@@ -3036,9 +2882,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "000938",
@@ -3057,15 +2901,13 @@ window.__REVIEW_DATA__ = {
       "pb": 4.316,
       "pe": 47.344,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "605566",
@@ -3109,7 +2951,7 @@ window.__REVIEW_DATA__ = {
       "pb": 5.005,
       "pe": 736.0,
       "industry": "",
-      "ticktime": "15:35:00",
+      "ticktime": "16:29:00",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3134,7 +2976,7 @@ window.__REVIEW_DATA__ = {
       "pb": 5.803,
       "pe": -53.254,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3159,15 +3001,13 @@ window.__REVIEW_DATA__ = {
       "pb": 1.444,
       "pe": 23.293,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603859",
@@ -3192,9 +3032,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002048",
@@ -3213,7 +3051,7 @@ window.__REVIEW_DATA__ = {
       "pb": 1.556,
       "pe": 44.824,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3238,15 +3076,13 @@ window.__REVIEW_DATA__ = {
       "pb": 4.799,
       "pe": -13.0,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002164",
@@ -3265,7 +3101,7 @@ window.__REVIEW_DATA__ = {
       "pb": 9.696,
       "pe": 77.243,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3296,9 +3132,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002827",
@@ -3317,15 +3151,13 @@ window.__REVIEW_DATA__ = {
       "pb": 14.605,
       "pe": 70.847,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "000700",
@@ -3344,7 +3176,7 @@ window.__REVIEW_DATA__ = {
       "pb": 4.574,
       "pe": 38.688,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3369,7 +3201,7 @@ window.__REVIEW_DATA__ = {
       "pb": 4.315,
       "pe": 178.2,
       "industry": "",
-      "ticktime": "15:36:00",
+      "ticktime": "16:30:00",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3425,9 +3257,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "000948",
@@ -3446,15 +3276,13 @@ window.__REVIEW_DATA__ = {
       "pb": 2.376,
       "pe": 180.193,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "001208",
@@ -3473,15 +3301,13 @@ window.__REVIEW_DATA__ = {
       "pb": 2.535,
       "pe": 58.85,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "605398",
@@ -3550,15 +3376,13 @@ window.__REVIEW_DATA__ = {
       "pb": 1.328,
       "pe": -19.507,
       "industry": "",
-      "ticktime": "15:35:00",
+      "ticktime": "16:29:00",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "003033",
@@ -3577,7 +3401,7 @@ window.__REVIEW_DATA__ = {
       "pb": 5.224,
       "pe": 43.645,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3602,15 +3426,13 @@ window.__REVIEW_DATA__ = {
       "pb": 5.972,
       "pe": 143.676,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "000408",
@@ -3629,15 +3451,13 @@ window.__REVIEW_DATA__ = {
       "pb": 6.09,
       "pe": 28.537,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "001326",
@@ -3656,7 +3476,7 @@ window.__REVIEW_DATA__ = {
       "pb": 4.029,
       "pe": 194.6,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "消费电子"
@@ -3712,9 +3532,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "601168",
@@ -3739,9 +3557,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603232",
@@ -3791,9 +3607,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "000573",
@@ -3812,15 +3626,13 @@ window.__REVIEW_DATA__ = {
       "pb": 3.13,
       "pe": 71.091,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002912",
@@ -3839,7 +3651,7 @@ window.__REVIEW_DATA__ = {
       "pb": 3.521,
       "pe": 76.293,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3864,7 +3676,7 @@ window.__REVIEW_DATA__ = {
       "pb": 4.772,
       "pe": 37.855,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -3889,15 +3701,13 @@ window.__REVIEW_DATA__ = {
       "pb": 2.628,
       "pe": 48.81,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002987",
@@ -3916,15 +3726,13 @@ window.__REVIEW_DATA__ = {
       "pb": 4.834,
       "pe": 36.816,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "605133",
@@ -3949,9 +3757,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603138",
@@ -4020,15 +3826,13 @@ window.__REVIEW_DATA__ = {
       "pb": 4.945,
       "pe": 805.0,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "600857",
@@ -4053,9 +3857,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "002212",
@@ -4074,7 +3876,7 @@ window.__REVIEW_DATA__ = {
       "pb": 1.49,
       "pe": 178.383,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
@@ -4105,9 +3907,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "601360",
@@ -4132,9 +3932,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "000737",
@@ -4153,15 +3951,13 @@ window.__REVIEW_DATA__ = {
       "pb": 2.323,
       "pe": 24.217,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603458",
@@ -4230,15 +4026,13 @@ window.__REVIEW_DATA__ = {
       "pb": 2.786,
       "pe": -142.257,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData",
       "concepts": [
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "603912",
@@ -4263,9 +4057,7 @@ window.__REVIEW_DATA__ = {
         "其他涨停"
       ],
       "limit_reason": "单股事件、低位补涨或暂未归入主线概念",
-      "new_concepts": [
-        "其他涨停"
-      ]
+      "new_concepts": []
     },
     {
       "code": "601068",
@@ -4301,75 +4093,6 @@ window.__REVIEW_DATA__ = {
       "trend": "连续活跃",
       "highlight": true,
       "history": [
-        {
-          "date": "2026-12-29",
-          "count": 62,
-          "leader": "志晟信息",
-          "stocks": [
-            "志晟信息",
-            "爱司凯",
-            "清研环境",
-            "永信至诚",
-            "惠城环保",
-            "云涌科技",
-            "奇安信",
-            "盛邦安全",
-            "普联软件",
-            "日上集团",
-            "曲江文旅",
-            "航天信息",
-            "古汉医药",
-            "国机通用",
-            "兰石重装",
-            "恒为科技",
-            "彩虹集团",
-            "西安饮食",
-            "峨眉山Ａ",
-            "天奥电子",
-            "新炬网络",
-            "王子新材",
-            "欣贺股份",
-            "宁波华翔",
-            "金帝股份",
-            "一鸣食品",
-            "会稽山",
-            "凯迪股份",
-            "星网锐捷",
-            "启明星辰",
-            "证通电子",
-            "吉大正元",
-            "中科金财",
-            "征和工业",
-            "中天精装",
-            "中新赛克",
-            "东方中科",
-            "华新精科",
-            "声迅股份",
-            "中国科传",
-            "光洋股份",
-            "可川科技",
-            "中国长城",
-            "通鼎互联",
-            "铁流股份",
-            "长城科技",
-            "南方精工",
-            "秦川机床",
-            "天普股份",
-            "华翔股份",
-            "国光连锁",
-            "宿迁联盛",
-            "天融信",
-            "福达股份",
-            "英洛华",
-            "星网宇达",
-            "深桑达Ａ",
-            "日发精机",
-            "凯瑞德",
-            "海能达",
-            "天地源",
-            "金 融 街"
-          ]
-        },
         {
           "date": "2026-12-30",
           "count": 41,
@@ -4504,6 +4227,93 @@ window.__REVIEW_DATA__ = {
             "佳力图",
             "中铝国际"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "count": 80,
+          "leader": "N宇隆",
+          "stocks": [
+            "N宇隆",
+            "N鑫巨宏",
+            "众诚科技",
+            "荣信文化",
+            "迪普科技",
+            "康众科技",
+            "奇安信",
+            "星环科技",
+            "盛邦安全",
+            "英方软件",
+            "邦彦技术",
+            "常友科技",
+            "博睿数据",
+            "映翰通",
+            "优刻得",
+            "网宿科技",
+            "国芯科技",
+            "山石网科",
+            "同有科技",
+            "威派格",
+            "川大智胜",
+            "瑞斯康达",
+            "证通电子",
+            "延华智能",
+            "深中华A",
+            "洛阳钼业",
+            "电科数字",
+            "法尔胜",
+            "禾望电气",
+            "恒为科技",
+            "皮阿诺",
+            "用友网络",
+            "紫光股份",
+            "福莱蒽特",
+            "楚天龙",
+            "吉大正元",
+            "多利科技",
+            "能科科技",
+            "宁波华翔",
+            "航天发展",
+            "宁波东力",
+            "金诚信",
+            "高争民爆",
+            "模塑科技",
+            "奥飞娱乐",
+            "科森科技",
+            "泛微网络",
+            "南天信息",
+            "华菱线缆",
+            "新炬网络",
+            "可川科技",
+            "金溢科技",
+            "征和工业",
+            "奥普光电",
+            "藏格矿业",
+            "联域股份",
+            "天普股份",
+            "安邦护卫",
+            "西部矿业",
+            "格尔软件",
+            "新坐标",
+            "粤宏远Ａ",
+            "中新赛克",
+            "盛龙股份",
+            "科远智慧",
+            "京北方",
+            "嵘泰股份",
+            "海量数据",
+            "信雅达",
+            "常山北明",
+            "宁波中百",
+            "天融信",
+            "国网信通",
+            "三六零",
+            "北方铜业",
+            "勘设股份",
+            "乐凯胶片",
+            "慈文传媒",
+            "佳力图",
+            "中铝国际"
+          ]
         }
       ]
     }
@@ -4515,14 +4325,14 @@ window.__REVIEW_DATA__ = {
       "concept": "其他涨停",
       "price": 31.13,
       "change_pct": 330.567,
-      "divergence_day": "2026-12-31",
+      "divergence_day": "2027-01-01",
       "features": [
         "板块龙头",
         "20cm涨停",
         "放量分歧",
-        "新增概念"
+        "板块连续"
       ],
-      "consensus_day": "2026-12-31 + 首板",
+      "consensus_day": "2026-12-31 + 延续",
       "tomorrow_view": "分歧放量，重点看开盘承接和回封力度",
       "highlight": true
     },
@@ -4532,14 +4342,14 @@ window.__REVIEW_DATA__ = {
       "concept": "其他涨停",
       "price": 185.0,
       "change_pct": 148.823,
-      "divergence_day": "2026-12-31",
+      "divergence_day": "2027-01-01",
       "features": [
         "前排领涨",
         "20cm涨停",
         "放量分歧",
-        "新增概念"
+        "板块连续"
       ],
-      "consensus_day": "2026-12-31 + 首板",
+      "consensus_day": "2026-12-31 + 延续",
       "tomorrow_view": "分歧放量，重点看开盘承接和回封力度",
       "highlight": true
     },
@@ -4549,14 +4359,14 @@ window.__REVIEW_DATA__ = {
       "concept": "其他涨停",
       "price": 27.58,
       "change_pct": 29.972,
-      "divergence_day": "2026-12-31",
+      "divergence_day": "2027-01-01",
       "features": [
         "前排领涨",
         "20cm涨停",
         "放量分歧",
-        "新增概念"
+        "板块连续"
       ],
-      "consensus_day": "2026-12-31 + 首板",
+      "consensus_day": "2026-12-31 + 延续",
       "tomorrow_view": "分歧放量，重点看开盘承接和回封力度",
       "highlight": true
     },
@@ -4566,14 +4376,13 @@ window.__REVIEW_DATA__ = {
       "concept": "其他涨停",
       "price": 31.3,
       "change_pct": 20.015,
-      "divergence_day": "2026-12-31",
+      "divergence_day": "2027-01-01",
       "features": [
         "20cm涨停",
         "放量分歧",
-        "新增概念",
         "板块连续"
       ],
-      "consensus_day": "2026-12-31 + 首板",
+      "consensus_day": "2026-12-31 + 延续",
       "tomorrow_view": "分歧放量，重点看开盘承接和回封力度",
       "highlight": true
     }
@@ -4597,7 +4406,7 @@ window.__REVIEW_DATA__ = {
       "pb": 12.628,
       "pe": 91.559,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData"
     },
     {
@@ -4657,7 +4466,7 @@ window.__REVIEW_DATA__ = {
       "pb": 3.27,
       "pe": -142.273,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData"
     },
     {
@@ -4677,7 +4486,7 @@ window.__REVIEW_DATA__ = {
       "pb": 4.507,
       "pe": 86.655,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData"
     },
     {
@@ -4817,7 +4626,7 @@ window.__REVIEW_DATA__ = {
       "pb": 3.847,
       "pe": 30.923,
       "industry": "",
-      "ticktime": "15:35:15",
+      "ticktime": "16:29:15",
       "source": "Sina Market_Center.getHQNodeData"
     },
     {
@@ -4897,7 +4706,7 @@ window.__REVIEW_DATA__ = {
       "pb": 5.641,
       "pe": 70.939,
       "industry": "",
-      "ticktime": "15:35:30",
+      "ticktime": "16:29:30",
       "source": "Sina Market_Center.getHQNodeData"
     },
     {
@@ -4957,7 +4766,7 @@ window.__REVIEW_DATA__ = {
       "pb": 8.219,
       "pe": -218.961,
       "industry": "",
-      "ticktime": "15:35:45",
+      "ticktime": "16:29:45",
       "source": "Sina Market_Center.getHQNodeData"
     },
     {
